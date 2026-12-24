@@ -1,5 +1,9 @@
 .env
+.env.*
+!.env.example
 .streamlit/secrets.toml
+*.md
+!README.md
 .venv/
 .cache/
 requirements.json

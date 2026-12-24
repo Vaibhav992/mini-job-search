@@ -118,6 +118,10 @@ if __name__ == "__main__":
         execute(run_id, pull=daily or "--pull" in sys.argv)
     except RuntimeError as error:
         sys.exit(str(error))
+    except Exception as error:
+        if not daily:
+            raise
+        sys.exit(f"The run failed: {type(error).__name__}. The reason is on the Schedule page, or the database could not be reached.")
     stats = db.row("select stats from runs where id = %s", (run_id,))["stats"]
     print(f"Run {run_id}: {stats}\n")
     if daily:

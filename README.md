@@ -1,8 +1,6 @@
 # Daily Job Matcher
 
-Every morning this app pulls fresh openings from company careers pages and public job boards, ranks them against my resume, and writes a tailored CV for the top 5. It runs on my own computer in Docker. The data lives in Neon Postgres.
-
-The reasons behind the choices are in [APPROACH.md](APPROACH.md). [LEARNING.md](LEARNING.md) explains how each part works, phase by phase, in Hindi and English.
+Every morning this app pulls fresh openings from company careers pages and public job boards, ranks them against my resume, and writes a tailored CV for the top 5. It runs on my own computer in Docker or on Streamlit Community Cloud. The data lives in Neon Postgres.
 
 ## What it does
 
@@ -11,6 +9,13 @@ The reasons behind the choices are in [APPROACH.md](APPROACH.md). [LEARNING.md](
 3. **Filters and scores** each job from 0 to 100 against my resume and my requirements, and shows where the points came from.
 4. **Writes a CV** for the top 5 with DeepSeek or OpenRouter. Code then checks every changed line against the resume and throws out anything the resume doesn't say.
 5. **Runs on a schedule I set** in the UI. If the computer was off at that time, the run starts when the app comes back up that day.
+
+## Why I built it this way
+
+- **Public careers boards and feeds.** They offer job data openly, and it comes straight from the employer. LinkedIn, Naukri and Indeed don't allow scraping, so I left them out.
+- **A score I can explain.** Skills, job title and experience follow plain rules and make up 80 of the 100 points. Text similarity adds the other 20, because it can't tell that a job wants 8 years and I have 2.
+- **The LLM only rewords.** Each new line is compared with the resume line it came from. If a number, skill or claim was added, the original line goes back in.
+- **One database.** Postgres with pgvector holds the jobs, the vectors, the settings and the resume file, so there is no second service to keep in step.
 
 ## Run it
 
@@ -67,7 +72,7 @@ py -3.12 -m venv .venv; .\.venv\Scripts\pip install -r requirements.txt
 
 The cloud runs one command, so the UI starts the API inside the same app. The API is reachable only from there.
 
-1. Push this folder to a **private** GitHub repository. An app from a private repository is private by default, and it has to stay that way because the app has no login of its own.
+1. Push this folder to GitHub.
 2. On [share.streamlit.io](https://share.streamlit.io) choose "Create app", pick the repository, and set the main file to `ui.py`.
 3. Open "Advanced settings", choose Python 3.12, and paste this under "Secrets" with your own values:
 
@@ -79,13 +84,40 @@ DEEPSEEK_API_KEY = "..."
 
 For OpenRouter, set `LLM_PROVIDER = "openrouter"` and use `OPENROUTER_API_KEY`.
 
-4. Press "Deploy". Other people can be let in by email from the Share menu.
+4. Press "Deploy".
+5. Before uploading a resume, open the app's settings, go to "Sharing", and allow only specific people. The app has no login of its own, and an app from a public repository is open to everyone by default.
 
 Good to know:
 
-- An app with no visitors for 12 hours goes to sleep, and the schedule sleeps with it. The missed run starts when the app is opened again that day.
+- An app with no visitors for 12 hours goes to sleep, and the schedule sleeps with it. The daily job below runs either way.
 - After changing a secret or pushing new code, use "Reboot app" in the app menu.
 - Run it in one place at a time. The cloud app and Docker share the database, and starting one marks a run of the other as stopped.
+
+## Daily job on GitHub
+
+`.github/workflows/daily.yml` does the full run every morning at 6:43 India time and saves the matches and CVs to the same database. The app shows them whenever it is opened.
+
+Add the same values as repository secrets. Each command asks for the value:
+
+```powershell
+gh secret set DATABASE_URL
+```
+
+```powershell
+gh secret set DEEPSEEK_API_KEY
+```
+
+To try it right away:
+
+```powershell
+gh workflow run daily.yml
+```
+
+- With OpenRouter, also set `LLM_PROVIDER` to `openrouter` and add `OPENROUTER_API_KEY`.
+- To change the time, edit `cron` in the file. The first number is the minute, the second is the hour.
+- Keep the schedule inside the app off, or there will be two runs a day.
+- GitHub can start the job late when it is busy. In a public repository it also turns the schedule off after 60 days without a commit.
+- The job's log shows only counts. No job, resume line or contact detail is printed, because logs of a public repository are public.
 
 ## How it fits together
 
@@ -118,6 +150,7 @@ careers boards + job feeds
 | `app/llm.py`, `app/tailor.py`, `app/cv_docx.py` | Writing, checking and rendering the CV |
 | `app/pipeline.py`, `app/schedule.py` | The daily run and its schedule |
 | `app/main.py`, `ui.py` | API and UI |
+| `.github/workflows/daily.yml` | The morning run on GitHub |
 | `data/companies.csv` | The company dataset |
 | `data/candidates.txt` | Company names to check when rebuilding the dataset |
 

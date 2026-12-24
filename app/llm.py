@@ -11,7 +11,6 @@ REFUSALS = {
     401: "the API key was rejected",
     402: "the account has no balance left",
     403: "this key may not use the model",
-    404: "the model name was not found",
 }
 
 
@@ -51,7 +50,11 @@ def ask(system: str, payload: dict, shape: type[BaseModel]) -> BaseModel:
             problem = f"the service is busy ({response.status_code})"
             continue
         if response.status_code != 200:
-            raise LLMError(f"{name} answered {response.status_code}: {response.text[:200]}")
+            try:
+                reason = response.json()["error"]["message"]
+            except (ValueError, KeyError, TypeError):
+                reason = response.text
+            raise LLMError(f"{name} answered {response.status_code} for {settings.model}: {reason[:250]}")
         choices = response.json().get("choices")
         if not choices:
             problem = "the service sent no answer"

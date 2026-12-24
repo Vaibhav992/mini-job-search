@@ -1,0 +1,10 @@
+.env
+.streamlit/secrets.toml
+.venv/
+.cache/
+requirements.json
+output/
+*.pdf
+*.docx
+__pycache__/
+*.pyc

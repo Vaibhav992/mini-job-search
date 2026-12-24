@@ -1,0 +1,7 @@
+*
+!requirements.txt
+!ui.py
+!app/
+!data/
+!.streamlit/
+**/__pycache__/

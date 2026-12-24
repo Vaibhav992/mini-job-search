@@ -1,0 +1,12 @@
+{
+  "roles": ["Backend Engineer", "Software Engineer"],
+  "must_have_skills": [],
+  "years_experience": null,
+  "locations": ["India"],
+  "work_mode": "any",
+  "exclude_companies": [],
+  "exclude_words": ["Manager", "Intern"],
+  "max_age_days": 30,
+  "min_score": 60,
+  "top_n": 5
+}

@@ -1,0 +1,301 @@
+Stripe
+Airbnb
+Databricks
+Cloudflare
+Coinbase
+Figma
+Discord
+Reddit
+Pinterest
+Dropbox
+Instacart
+Robinhood
+Brex
+Ramp
+Plaid
+Airtable
+Asana
+Twilio
+Okta
+MongoDB
+Elastic
+GitLab
+Datadog
+Grafana Labs
+HashiCorp
+Confluent
+Cockroach Labs
+ClickHouse
+PlanetScale
+Supabase
+Vercel
+Netlify
+Render
+Railway
+Fly.io
+Postman
+Rubrik
+Druva
+Sumo Logic
+New Relic
+PagerDuty
+LaunchDarkly
+CircleCI
+Sourcegraph
+Linear
+Notion
+Miro
+Webflow
+Zapier
+Remote
+Deel
+Rippling
+Gusto
+Checkr
+Affirm
+Chime
+Mercury
+Wise
+Monzo
+Revolut
+N26
+Adyen
+Klarna
+Checkout.com
+GoCardless
+SumUp
+OpenAI
+Anthropic
+Cohere
+Mistral AI
+Hugging Face
+Perplexity
+Scale AI
+ElevenLabs
+LangChain
+LlamaIndex
+Pinecone
+Weaviate
+Qdrant
+Harvey
+Sierra
+Decagon
+Cursor
+Cognition
+Replit
+Modal
+Baseten
+Together AI
+Fireworks AI
+Anyscale
+Weights & Biases
+Labelbox
+Snorkel AI
+Dataiku
+DataRobot
+Fivetran
+dbt Labs
+Airbyte
+Hightouch
+Census
+Hex
+Sigma Computing
+ThoughtSpot
+Amplitude
+Mixpanel
+Segment
+Braze
+Iterable
+Klaviyo
+HubSpot
+Attentive
+Highspot
+Outreach
+Salesloft
+MindTickle
+CRED
+Meesho
+Paytm
+PhonePe
+Groww
+Zeta
+Swiggy
+Zomato
+Flipkart
+Myntra
+Ola
+Rapido
+Dream11
+Dream Sports
+Games24x7
+ShareChat
+InMobi
+Glance
+BrowserStack
+Freshworks
+Zoho
+Chargebee
+CleverTap
+MoEngage
+WebEngage
+Hasura
+Atlan
+Sprinklr
+Innovaccer
+HighRadius
+Icertis
+Uniphore
+Yellow.ai
+Krutrim
+Navi
+Jupiter
+Fi Money
+Cashfree Payments
+Juspay
+Setu
+M2P Fintech
+Pine Labs
+BharatPe
+Acko
+Digit Insurance
+PolicyBazaar
+upGrad
+PhysicsWallah
+Cult.fit
+Urban Company
+NoBroker
+Lenskart
+Nykaa
+Delhivery
+Porter
+Shiprocket
+Zepto
+Blinkit
+BigBasket
+Licious
+Udaan
+Coupa
+Nutanix
+Cohesity
+Zscaler
+Netskope
+Abnormal Security
+Snyk
+Tanium
+Rapid7
+Vanta
+Drata
+1Password
+Bitwarden
+Tailscale
+Canonical
+Automattic
+Toptal
+Turing
+Crossover
+Andela
+Binance
+OKX
+Consensys
+Alchemy
+Chainlink Labs
+Polygon Labs
+CoinDCX
+CoinSwitch
+Agoda
+Booking.com
+Delivery Hero
+HelloFresh
+GetYourGuide
+Trade Republic
+Personio
+Celonis
+Contentful
+Spotify
+Palantir
+Waymo
+Zoox
+Nuro
+Samsara
+Verkada
+Flexport
+Faire
+Toast
+Lyft
+Thumbtack
+Nextdoor
+Duolingo
+Coursera
+Udemy
+Quizlet
+Khan Academy
+Coda
+ClickUp
+Loom
+Calendly
+Typeform
+Pleo
+Qonto
+Alan
+Doctolib
+Back Market
+Ledger
+Tines
+Temporal
+Kong
+Tyk
+Camunda
+n8n
+Tray.ai
+Workato
+Appsmith
+ToolJet
+Sigmoid
+Fractal
+Tiger Analytics
+Thoughtworks
+EPAM
+Tekion
+Eightfold AI
+Moveworks
+Smallcase
+Zerodha
+Sentry
+Honeycomb
+Chronosphere
+Sardine
+Persona
+Alloy
+Lithic
+Marqeta
+Modern Treasury
+Pilot
+Carta
+AngelList
+Wellfound
+Lattice
+Culture Amp
+Greenhouse
+Ashby
+Lever
+Razorpay|greenhouse|razorpaysoftwareprivatelimited
+Glean|greenhouse|gleanwork
+DoorDash|greenhouse|doordashusa
+Gong|greenhouse|gongio
+Wiz|greenhouse|wizinc
+HackerRank|greenhouse|hackerrank
+Zenoti|greenhouse|zenoti
+Observe.AI|greenhouse|observeai
+Intercom|greenhouse|intercom
+Sarvam AI|ashby|sarvam
+Kraken|ashby|kraken.com
+Composio|ashby|composio
+OpenRouter|ashby|openrouter
+Lovable|ashby|lovable
+PostHog|ashby|posthog
+bunq|recruitee|bunq
+Nagarro|smartrecruiters|Nagarro1
+Canva|smartrecruiters|Canva
+Experian|smartrecruiters|Experian
+Ubisoft|smartrecruiters|Ubisoft2
+Western Digital|smartrecruiters|WesternDigital

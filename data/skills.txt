@@ -1,0 +1,164 @@
+Python
+Java
+JavaScript|ecmascript
+TypeScript
+Go|golang
+Rust
+C++|cpp
+C#
+Kotlin
+Swift
+Scala
+Ruby
+PHP
+Elixir
+Erlang
+Clojure
+Haskell
+Dart
+Perl
+MATLAB
+Solidity
+Bash|shell scripting
+SQL
+HTML|html5
+CSS|css3
+Spring Boot|springboot
+Spring|spring framework|spring mvc|spring cloud
+Hibernate|jpa
+Quarkus
+Micronaut
+Django
+FastAPI|fast api
+Flask
+Celery
+SQLAlchemy
+Pydantic
+Streamlit
+Node.js|nodejs|node js
+Express|express.js|expressjs
+NestJS|nest.js
+Next.js|nextjs
+React|react.js|reactjs
+React Native
+Angular|angularjs
+Vue|vue.js|vuejs
+Svelte
+Redux
+Tailwind|tailwind css|tailwindcss
+Flutter
+Android
+iOS
+Ruby on Rails|rails
+Laravel
+.NET|dotnet|.net core|asp.net
+GraphQL
+REST|rest api|rest apis|restful|restful api|restful apis
+gRPC
+WebSockets|websocket
+Microservices|micro services|microservice
+Event-driven architecture|event driven|event driven architecture
+Distributed systems|distributed system
+System design
+PostgreSQL|postgres
+MySQL
+MongoDB|mongo
+Redis
+Cassandra
+DynamoDB
+Oracle
+SQL Server|mssql
+SQLite
+Neo4j
+ClickHouse
+Elasticsearch|elastic search|opensearch
+Snowflake
+BigQuery
+Redshift
+Databricks
+pgvector
+Pinecone
+Weaviate
+Qdrant
+Milvus
+FAISS
+Kafka|apache kafka
+RabbitMQ
+SQS
+Pub/Sub|pubsub
+Spark|apache spark|pyspark
+Flink|apache flink
+Airflow|apache airflow
+dbt
+Hadoop
+Hive
+Tableau
+Power BI|powerbi
+Looker
+AWS|amazon web services
+GCP|google cloud|google cloud platform
+Azure|microsoft azure
+Lambda|aws lambda
+Serverless
+Docker
+Kubernetes|k8s
+Helm
+Terraform
+Ansible
+Pulumi
+Jenkins
+GitHub Actions
+GitLab CI
+ArgoCD|argo cd
+CI/CD|ci cd|cicd
+Git
+Linux
+Nginx
+Prometheus
+Grafana
+Datadog
+OpenTelemetry
+Observability
+Machine learning
+Deep learning
+NLP|natural language processing
+Computer vision
+PyTorch
+TensorFlow
+Keras
+scikit-learn|sklearn|scikit learn
+Pandas
+NumPy
+Hugging Face|huggingface
+Transformers
+LLM|llms|large language model|large language models
+RAG|retrieval augmented generation
+LangChain
+LangGraph
+LlamaIndex
+MCP|model context protocol
+AI agents|agentic|ai agent
+Prompt engineering
+Fine-tuning|fine tuning|finetuning
+Embeddings
+Vector database|vector databases|vector db|vector search
+MLOps
+OpenAI|openai api
+MLflow
+OAuth|oauth2|oauth 2.0
+JWT
+Keycloak
+Selenium
+Playwright
+Cypress
+JUnit
+Pytest
+Jest
+Maven
+Gradle
+Webpack
+Figma
+Agile|scrum
+Jira
+Salesforce
+SAP

@@ -1,0 +1,39 @@
+name: daily-job-matcher
+
+services:
+  api:
+    build:
+      context: .
+      network: host
+    image: daily-job-matcher
+    env_file: .env
+    ports:
+      - "127.0.0.1:8010:8000"
+    init: true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/openapi.json')"]
+      interval: 30s
+      timeout: 10s
+      start_period: 60s
+      start_interval: 2s
+
+  ui:
+    build:
+      context: .
+      network: host
+    image: daily-job-matcher
+    command: ["streamlit", "run", "ui.py", "--server.address=0.0.0.0", "--server.headless=true"]
+    environment:
+      API_URL: http://api:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    init: true
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+
+networks:
+  default:
+    enable_ipv6: true
